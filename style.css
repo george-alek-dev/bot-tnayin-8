@@ -1,0 +1,54 @@
+
+.log-nav{
+    justify-content: space-between;
+}
+.logo{
+    align-items: center;
+    text-align: center;
+}
+.logo i{
+    align-content: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: black;
+    font-size: 60px;
+    color: white;
+}
+.bar ul li a{
+    text-decoration: none;
+}
+.bar ul li a:hover{
+    color: rgb(220, 220, 220)!important;
+}
+.titl{
+    height: 65vh;
+    background: lightblue;
+}
+.boxs{
+    height: fit-content;
+}
+.box{
+    height: 380px;
+    border-radius: 50px;
+    transform: translateY(-250px);
+}
+.box button , .write button{
+    border: none;
+    background: orange;
+    color: white;
+    border-radius: 20px;
+}
+.end{
+    border: 1px solid black ;
+    height: 75vh;
+    background-image: url(image/solo.avif);
+    background-size: cover;
+    background-position: center;
+}
+input{
+    border-radius: 20px;
+}
+.tx{
+    transform: translateY(-150px);
+}
